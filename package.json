@@ -1,6 +1,6 @@
 {
   "name": "svg-mcp",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "MCP server that allows AI to view SVGs",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
