@@ -1,12 +1,15 @@
 {
   "name": "svg-mcp",
-  "version": "0.1.0",
-  "description": "MCP server that renders SVG to PNG for AI tool previews",
+  "version": "1.0.1",
+  "description": "MCP server that allows AI to view SVGs",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
     "build": "tsc",
     "start": "tsc && node dist/index.js"
+  },
+  "bin": {
+    "svg-mcp" : "dist/index.js"
   },
   "keywords": [
     "mcp",
